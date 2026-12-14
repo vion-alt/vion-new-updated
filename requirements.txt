@@ -1,0 +1,4 @@
+aiograpi
+instagrapi>=3.2
+requests
+requests[socks]
